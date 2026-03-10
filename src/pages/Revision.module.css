@@ -1,0 +1,56 @@
+.wrap { padding: 26px 0 60px; }
+.progWrap { background: var(--bg3); border: 1px solid var(--border); border-radius: var(--r); padding: 15px 18px; margin-bottom: 20px; }
+.progLabel { display: flex; justify-content: space-between; font-size: .78rem; color: var(--text2); margin-bottom: 9px; }
+.layout { display: grid; grid-template-columns: 230px 1fr; gap: 20px; align-items: start; }
+
+/* SIDEBAR */
+.sidebar { background: var(--bg3); border: 1px solid var(--border); border-radius: var(--r-lg); overflow: hidden; position: sticky; top: 72px; }
+.subjSwitcher { display: flex; padding: 9px; gap: 5px; border-bottom: 1px solid var(--border); }
+.subjBtn { flex: 1; padding: 7px 4px; font-size: .73rem; font-weight: 600; background: transparent; border: 1px solid var(--border); border-radius: 6px; color: var(--text2); cursor: pointer; transition: all .15s; font-family: var(--font); }
+.subjBtnActive { background: var(--blue-dim); border-color: var(--blue-br); color: var(--blue-lt); }
+.sbLabel { font-size: .63rem; font-weight: 700; color: var(--text3); text-transform: uppercase; letter-spacing: .1em; padding: 11px 14px 5px; }
+.sbRow { display: flex; align-items: center; gap: 8px; padding: 9px 14px; font-size: .83rem; color: var(--text2); cursor: pointer; border-left: 2px solid transparent; transition: all .15s; }
+.sbRow:hover { background: rgba(255,255,255,.02); color: var(--text); }
+.sbActive { border-left-color: var(--blue); background: var(--blue-dim); color: var(--blue-lt); }
+.sbCount { margin-left: auto; font-size: .68rem; font-family: var(--mono); color: var(--text3); }
+
+/* MAIN */
+.mainHead { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; margin-bottom: 18px; flex-wrap: wrap; }
+.topicTitle { font-size: 1.35rem; font-weight: 800; letter-spacing: -.025em; }
+.topicSub { font-size: .77rem; color: var(--text3); margin-top: 2px; }
+.searchBox { position: relative; }
+.searchBox i { position: absolute; left: 10px; top: 50%; transform: translateY(-50%); color: var(--text3); font-size: .8rem; pointer-events: none; }
+.searchBox input { padding-left: 30px !important; width: 210px; }
+
+/* CARD */
+.card { background: var(--bg3); border: 1px solid var(--border); border-radius: var(--r-lg); padding: 20px; margin-bottom: 13px; transition: border-color .2s; }
+.card:hover { border-color: var(--border2); }
+.learned { border-left: 3px solid var(--green) !important; }
+.pinned  { border-left: 3px solid var(--amber) !important; }
+.cardHead { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 13px; }
+.cardName { font-weight: 700; font-size: .95rem; margin-bottom: 5px; }
+.cardActions { display: flex; gap: 6px; }
+.iconBtn {
+  width: 30px; height: 30px; background: rgba(255,255,255,.03);
+  border: 1px solid var(--border); border-radius: 7px;
+  display: flex; align-items: center; justify-content: center;
+  cursor: pointer; font-size: .82rem; color: var(--text3);
+  transition: all .15s; text-decoration: none;
+}
+.iconBtn:hover { border-color: var(--border2); color: var(--text); }
+.pinnedBtn { background: rgba(245,158,11,.1); border-color: rgba(245,158,11,.3); color: var(--amber); }
+.formula { background: var(--bg2); border-radius: 9px; padding: 16px 20px; font-family: var(--mono); font-size: 1.25rem; font-weight: 600; text-align: center; margin: 13px 0; letter-spacing: .02em; }
+.desc { font-size: .84rem; color: var(--text2); line-height: 1.65; }
+.cardFoot { display: flex; justify-content: flex-end; margin-top: 13px; padding-top: 11px; border-top: 1px solid var(--border); }
+.learnBtn {
+  background: rgba(16,185,129,.08); border: 1px solid rgba(16,185,129,.25);
+  color: var(--green); border-radius: 7px; padding: 6px 15px;
+  font-size: .8rem; font-weight: 600; cursor: pointer;
+  transition: all .2s; font-family: var(--font);
+}
+.learnBtn:hover { background: rgba(16,185,129,.15); }
+.done { background: var(--green) !important; color: white !important; border-color: var(--green) !important; }
+.empty { text-align: center; padding: 60px 20px; color: var(--text3); }
+.empty i { font-size: 2rem; display: block; margin-bottom: 10px; }
+
+@media (max-width: 768px) { .layout { grid-template-columns: 1fr; } .sidebar { position: static; } }

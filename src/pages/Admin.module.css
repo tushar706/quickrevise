@@ -1,0 +1,52 @@
+.wrap { padding: 32px 0 60px; }
+.header { margin-bottom: 28px; }
+.adminBadge { display: inline-flex; align-items: center; gap: 6px; background: rgba(245,158,11,.1); border: 1px solid rgba(245,158,11,.28); border-radius: 20px; padding: 4px 13px; font-size: .72rem; font-weight: 700; color: var(--amber); margin-bottom: 10px; letter-spacing: .04em; }
+.layout { display: grid; grid-template-columns: 200px 1fr; gap: 22px; align-items: start; }
+
+/* SIDEBAR */
+.sidebar { background: var(--bg3); border: 1px solid var(--border); border-radius: var(--r-lg); overflow: hidden; position: sticky; top: 72px; }
+.sbBtn { width: 100%; display: flex; align-items: center; gap: 10px; padding: 11px 16px; font-size: .86rem; font-weight: 500; background: transparent; border: none; border-left: 2px solid transparent; color: var(--text2); cursor: pointer; transition: all .15s; font-family: var(--font); text-align: left; }
+.sbBtn:hover { background: rgba(255,255,255,.03); color: var(--text); }
+.sbActive { border-left-color: var(--amber) !important; background: rgba(245,158,11,.07) !important; color: var(--amber) !important; }
+
+/* PANEL */
+.content { min-width: 0; }
+.panel { background: var(--bg3); border: 1px solid var(--border); border-radius: var(--r-lg); padding: 26px; }
+.panelTitle { font-size: 1.15rem; font-weight: 800; letter-spacing: -.025em; margin-bottom: 22px; }
+.panelSubTitle { font-size: .7rem; font-weight: 700; color: var(--text3); text-transform: uppercase; letter-spacing: .1em; margin-bottom: 12px; }
+
+/* DASHBOARD */
+.dashGrid { display: grid; grid-template-columns: repeat(auto-fill,minmax(160px,1fr)); gap: 13px; margin-bottom: 28px; }
+.dashCard { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--r); padding: 18px; text-align: center; transition: border-color .2s; }
+.dashCard:hover { border-color: var(--border2); }
+.dashVal { font-size: 2rem; font-weight: 900; letter-spacing: -.04em; line-height: 1; margin-bottom: 4px; }
+.dashLabel { font-size: .7rem; color: var(--text3); text-transform: uppercase; letter-spacing: .07em; }
+.quickLinks { }
+.quickBtn { display: flex; align-items: center; gap: 9px; width: 100%; padding: 11px 14px; background: var(--bg2); border: 1px solid var(--border); border-radius: 8px; color: var(--text2); font-size: .85rem; font-weight: 500; cursor: pointer; transition: all .15s; font-family: var(--font); margin-bottom: 8px; text-align: left; }
+.quickBtn:hover { border-color: var(--border2); color: var(--text); }
+
+/* BLOG */
+.postList { display: flex; flex-direction: column; gap: 8px; margin-bottom: 8px; }
+.postRow { display: flex; align-items: center; gap: 12px; padding: 12px 14px; background: var(--bg2); border: 1px solid var(--border); border-radius: 9px; transition: border-color .2s; }
+.postRow:hover { border-color: var(--border2); }
+.postEmoji { font-size: 1.4rem; flex-shrink: 0; }
+.postInfo { flex: 1; min-width: 0; }
+.postTitle { font-size: .88rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.postMeta { font-size: .72rem; color: var(--text3); margin-top: 2px; }
+.postActions { display: flex; gap: 6px; flex-shrink: 0; }
+.actionBtn { width: 28px; height: 28px; background: transparent; border: 1px solid var(--border); border-radius: 6px; display: flex; align-items: center; justify-content: center; cursor: pointer; font-size: .82rem; color: var(--text3); transition: all .15s; }
+.actionBtn:hover { border-color: var(--border2); color: var(--text); }
+
+/* FORM */
+.form { display: flex; flex-direction: column; gap: 16px; }
+.formRow { display: flex; gap: 13px; flex-wrap: wrap; }
+.fg { display: flex; flex-direction: column; gap: 6px; flex: 1; min-width: 140px; }
+.lbl { font-size: .68rem; font-weight: 700; color: var(--text2); text-transform: uppercase; letter-spacing: .08em; }
+.formActions { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.savedMsg { font-size: .83rem; color: var(--green); display: flex; align-items: center; gap: 6px; animation: fadeUp .2s ease; }
+
+/* INFO BOX */
+.infoBox { background: rgba(37,99,235,.07); border: 1px solid rgba(37,99,235,.2); border-radius: 9px; padding: 13px 16px; display: flex; gap: 10px; font-size: .84rem; color: var(--text2); line-height: 1.65; }
+.infoBox i { color: var(--blue-lt); flex-shrink: 0; margin-top: 2px; }
+
+@media (max-width: 768px) { .layout { grid-template-columns: 1fr; } .sidebar { position: static; } }
