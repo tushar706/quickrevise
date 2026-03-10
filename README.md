@@ -4,9 +4,9 @@ React + Vite frontend for GATE aspirants. Formula cards, PYQ browser, quiz mode,
 
 ---
 
-## 🚀 Setup (VS Code mein run karne ke liye)
+## 🚀 Setup VS Code 
 
-### Step 1 — Node.js install karo (agar nahi hai)
+### Step 1 — Install Node.js
 Download: https://nodejs.org (LTS version)
 
 Verify:
@@ -15,18 +15,18 @@ node -v
 npm -v
 ```
 
-### Step 2 — Project folder open karo VS Code mein
+### Step 2 —open project folder
 ```
 code quickrevise
 ```
 
-### Step 3 — Dependencies install karo
+### Step 3 — install Dependencies 
 VS Code terminal mein (Ctrl + `):
 ```
 npm install
 ```
 
-### Step 4 — Dev server start karo
+### Step 4 —start  Dev server 
 ```
 npm run dev
 ```
