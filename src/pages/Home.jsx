@@ -8,26 +8,64 @@ export default function Home() {
     <div className={`wrap enter ${s.home}`}>
 
       {/* HERO */}
+
       <section className={s.hero}>
+        <div className={s.heroBg} />
         <div className={s.glow} />
+        {/* Floating SVGs and Tech Elements */}
+        <div className={s.floatingElements}>
+          {/* Mechanical Gear */}
+          <svg className={s.gear} width="60" height="60" viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="20" stroke="#00eaff" strokeWidth="2"/><g stroke="#00eaff" strokeWidth="2"><line x1="30" y1="10" x2="30" y2="0"/><line x1="30" y1="50" x2="30" y2="60"/><line x1="10" y1="30" x2="0" y2="30"/><line x1="50" y1="30" x2="60" y2="30"/></g></svg>
+          {/* Circuit Board */}
+          <svg className={s.circuit} width="80" height="40" viewBox="0 0 80 40" fill="none"><rect x="10" y="10" width="60" height="20" rx="4" stroke="#00eaff" strokeWidth="1.5"/><line x1="40" y1="10" x2="40" y2="30" stroke="#00eaff" strokeWidth="1.5"/><circle cx="20" cy="20" r="2" fill="#00eaff"/><circle cx="60" cy="20" r="2" fill="#00eaff"/></svg>
+          {/* Control System Block Diagram */}
+          <svg className={s.block} width="60" height="30" viewBox="0 0 60 30" fill="none"><rect x="5" y="10" width="20" height="10" rx="2" stroke="#00eaff" strokeWidth="1.5"/><rect x="35" y="10" width="20" height="10" rx="2" stroke="#00eaff" strokeWidth="1.5"/><line x1="25" y1="15" x2="35" y2="15" stroke="#00eaff" strokeWidth="1.5"/></svg>
+          {/* Thermodynamics Equation */}
+          <div className={s.equation}>
+            <span>ΔS = ∫<sub>rev</sub> δQ/T</span>
+          </div>
+          {/* Programming Brackets */}
+          <div className={s.codeBrackets}>{'{'} <span style={{color:'#00eaff'}}>x = f(y);</span> {'}'}</div>
+        </div>
         <div className={s.tag}><i className="bi bi-lightning-fill" /> GATE 2025 · Last Minute Revision</div>
-        <h1>Revise <em>Formulas &amp; Concepts</em><br />in Minutes</h1>
-        <p>Topic-wise revision cards for Mechanical &amp; CS. Built for GATE aspirants who mean business.</p>
+        <h1>
+          <span className={s.cyanGlow}>Revise <em>Formulas & Concepts</em></span><br />
+          <span className={s.neonBlue}>in Minutes</span>
+        </h1>
+        <p className={s.heroDesc}>Topic-wise revision cards for Mechanical & CS.<br />Built for GATE aspirants who mean business.</p>
         <div className={s.heroBtns}>
           <button className="btn btn-blue" onClick={() => nav('/revision')}><i className="bi bi-play-fill" /> Start Revising</button>
           <button className="btn btn-outline" onClick={() => nav('/pyq')}><i className="bi bi-archive" /> Browse PYQs</button>
         </div>
+
+
       </section>
 
-      {/* STATS STRIP */}
-      <div className={s.stats}>
-        {[['145','Concepts Revised'],['85','Formulas Learned'],['2,400+','Total Formulas'],['12','Subjects'],['2','Completed']].map(([n,l],i) => (
-          <div key={i} className={s.statItem}>
-            <span className={s.statN}>{n}</span>
-            <span className={s.statL}>{l}</span>
-          </div>
-        ))}
-      </div>
+
+
+      {/* SEARCH ROW SECTION */}
+      <section className={s.searchRowSection}>
+        <form className={s.searchRowForm} onSubmit={e => e.preventDefault()}>
+          <select className={s.dropdown} defaultValue="">
+            <option value="" disabled>Branch</option>
+            <option value="ME">Mechanical</option>
+            <option value="CS">Computer Science</option>
+            <option value="ECE">Electronics</option>
+            <option value="EE">Electrical</option>
+          </select>
+          <select className={s.dropdown} defaultValue="">
+            <option value="" disabled>Subject</option>
+            <option value="Thermodynamics">Thermodynamics</option>
+            <option value="Control Systems">Control Systems</option>
+            <option value="Programming">Programming</option>
+            <option value="Digital Logic">Digital Logic</option>
+            <option value="Mechanics">Mechanics</option>
+            <option value="Networks">Networks</option>
+          </select>
+          <input className={s.simpleSearchInput} type="text" placeholder="Search formula..." />
+          <button className={s.simpleSearchBtn} type="submit"><i className="bi bi-search" /></button>
+        </form>
+      </section>
 
       {/* SUBJECTS */}
       <div className={s.secHead}>

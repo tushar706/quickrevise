@@ -1,28 +1,295 @@
+/* SEARCH ROW SECTION BELOW HERO */
+.searchRowSection {
+  margin: 38px auto 0 auto;
+  max-width: 700px;
+  background: rgba(10,16,32,0.82);
+  border-radius: 18px;
+  box-shadow: 0 2px 18px #00eaff11;
+  padding: 22px 18px 18px 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.searchRowForm {
+  display: flex;
+  gap: 14px;
+  width: 100%;
+  align-items: center;
+}
+/* SIMPLE SECTIONS BELOW HERO */
+.simpleSection {
+  background: rgba(10,16,32,0.82);
+  margin: 32px auto 0 auto;
+  max-width: 540px;
+  border-radius: 16px;
+  box-shadow: 0 2px 18px #00eaff11;
+  padding: 28px 22px 22px 22px;
+  text-align: center;
+}
+.sectionTitle {
+  color: #00eaff;
+  font-size: 1.32rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  letter-spacing: .01em;
+}
+.simpleSearchForm {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+.simpleSearchInput {
+  flex: 1 1 180px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: none;
+  background: #101a2a;
+  color: #eaffff;
+  font-size: 1rem;
+  box-shadow: 0 0 0 1.5px #00eaff33 inset;
+  outline: none;
+  transition: box-shadow 0.18s;
+}
+.simpleSearchInput:focus {
+  box-shadow: 0 0 0 2.5px #00eaffcc;
+}
+.simpleSearchBtn {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(90deg, #00eaff 60%, #1e90ff 100%);
+  color: #0a1020;
+  font-size: 1.1rem;
+  font-weight: 700;
+  box-shadow: 0 0 10px #00eaff77;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: background 0.18s, box-shadow 0.18s;
+}
+.simpleSearchBtn:hover, .simpleSearchBtn:focus {
+  background: linear-gradient(90deg, #1e90ff 0%, #00eaff 100%);
+  box-shadow: 0 0 18px #00eaffcc;
+}
+/* SEARCH INTERFACE */
+.searchCard {
+  position: relative;
+  margin: 38px auto 0 auto;
+  max-width: 620px;
+  border-radius: 22px;
+  background: rgba(18, 32, 54, 0.55);
+  box-shadow: 0 8px 48px #00eaff33, 0 1.5px 0 #00eaff22 inset;
+  backdrop-filter: blur(16px) saturate(1.2);
+  border: 1.5px solid #00eaff44;
+  z-index: 10;
+  overflow: hidden;
+}
+.searchBg {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(135deg, #0a1020 0 8px, #112244 8px 16px),
+    url('data:image/svg+xml;utf8,<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="0.5" y="0.5" width="99" height="99" rx="7.5" stroke="%2300eaff" stroke-opacity="0.08" stroke-width="1"/><path d="M0 50h100M50 0v100" stroke="%2300eaff" stroke-opacity="0.07"/></svg>');
+  background-size: 100% 100%, 120px 120px;
+  opacity: 0.22;
+  z-index: 0;
+  pointer-events: none;
+}
+.searchForm {
+  position: relative;
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  padding: 28px 28px 22px 28px;
+  z-index: 1;
+}
+.searchInput {
+  flex: 2 1 220px;
+  padding: 12px 18px;
+  border-radius: 14px;
+  border: none;
+  background: rgba(10, 16, 32, 0.92);
+  color: #eaffff;
+  font-size: 1.08rem;
+  box-shadow: 0 0 0 2px #00eaff55 inset, 0 0 16px #00eaff44;
+  outline: none;
+  transition: box-shadow 0.2s;
+}
+.searchInput:focus {
+  box-shadow: 0 0 0 3px #00eaffcc, 0 0 18px #00eaff99;
+}
+.dropdown {
+  flex: 1 1 120px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: none;
+  background: rgba(10, 16, 32, 0.92);
+  color: #00eaff;
+  font-size: 1.01rem;
+  box-shadow: 0 0 0 2px #00eaff33 inset;
+  outline: none;
+  appearance: none;
+  transition: box-shadow 0.2s;
+}
+.dropdown:focus {
+  box-shadow: 0 0 0 3px #00eaffcc, 0 0 12px #00eaff99;
+}
+.searchBtn {
+  flex: 0 0 auto;
+  padding: 12px 22px;
+  border-radius: 14px;
+  border: none;
+  background: linear-gradient(90deg, #00eaff 60%, #1e90ff 100%);
+  color: #0a1020;
+  font-size: 1.08rem;
+  font-weight: 700;
+  box-shadow: 0 0 18px #00eaffcc, 0 2px 0 #00eaff44 inset;
+  cursor: pointer;
+  transition: background 0.18s, box-shadow 0.18s;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.searchBtn:hover, .searchBtn:focus {
+  background: linear-gradient(90deg, #1e90ff 0%, #00eaff 100%);
+  box-shadow: 0 0 28px #00eaffee, 0 2px 0 #00eaff77 inset;
+}
 .home { padding: 32px 0 60px; }
 
 /* HERO */
-.hero { text-align: center; padding: 60px 20px 52px; position: relative; }
+
+.hero {
+  text-align: center;
+  padding: 80px 20px 60px;
+  position: relative;
+  background: #0a1020;
+  overflow: hidden;
+  min-height: 520px;
+  box-shadow: 0 0 80px 0 #00eaff22 inset;
+}
+.heroBg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 60% 40%, #0ff 0%, #0a1020 70%);
+  opacity: 0.13;
+  z-index: 0;
+}
 .glow {
-  position: absolute; width: 700px; height: 500px;
-  background: radial-gradient(circle, rgba(37,99,235,.12) 0%, transparent 70%);
+  position: absolute;
+  width: 900px;
+  height: 600px;
+  background: radial-gradient(circle, #00eaff33 0%, transparent 80%);
   top: 50%; left: 50%; transform: translate(-50%,-50%);
   pointer-events: none;
+  filter: blur(12px);
+  z-index: 1;
+}
+.floatingElements {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  pointer-events: none;
+  z-index: 2;
+}
+.gear {
+  position: absolute;
+  top: 18%; left: 12%;
+  opacity: 0.7;
+  filter: drop-shadow(0 0 8px #00eaffcc);
+  animation: float1 7s ease-in-out infinite;
+}
+.circuit {
+  position: absolute;
+  top: 60%; left: 80%;
+  opacity: 0.6;
+  filter: drop-shadow(0 0 10px #00eaffcc);
+  animation: float2 8s ease-in-out infinite;
+}
+.block {
+  position: absolute;
+  top: 35%; left: 70%;
+  opacity: 0.5;
+  filter: drop-shadow(0 0 7px #00eaffcc);
+  animation: float3 6s ease-in-out infinite;
+}
+.equation {
+  position: absolute;
+  top: 22%; left: 60%;
+  color: #00eaff;
+  font-family: var(--mono);
+  font-size: 1.1rem;
+  opacity: 0.7;
+  text-shadow: 0 0 8px #00eaffcc;
+  animation: float4 9s ease-in-out infinite;
+}
+.codeBrackets {
+  position: absolute;
+  top: 70%; left: 18%;
+  color: #00eaff;
+  font-family: var(--mono);
+  font-size: 1.1rem;
+  opacity: 0.7;
+  text-shadow: 0 0 8px #00eaffcc;
+  animation: float5 7s ease-in-out infinite;
+}
+@keyframes float1 {
+  0%,100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-18px) scale(1.08); }
+}
+@keyframes float2 {
+  0%,100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(16px) scale(1.04); }
+}
+@keyframes float3 {
+  0%,100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-12px) scale(1.06); }
+}
+@keyframes float4 {
+  0%,100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(10px) scale(1.03); }
+}
+@keyframes float5 {
+  0%,100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-10px) scale(1.02); }
 }
 .tag {
   display: inline-flex; align-items: center; gap: 6px;
-  background: rgba(37,99,235,.09); border: 1px solid rgba(37,99,235,.26);
+  background: rgba(0,234,255,0.09); border: 1px solid rgba(0,234,255,0.26);
   border-radius: 20px; padding: 5px 14px;
   font-size: .74rem; font-family: var(--mono);
-  color: var(--blue-lt); margin-bottom: 22px; letter-spacing: .04em;
+  color: #00eaff; margin-bottom: 22px; letter-spacing: .04em;
+  box-shadow: 0 0 12px #00eaff33;
+  z-index: 3;
 }
 .hero h1 {
   font-size: clamp(2.2rem,5vw,3.8rem);
   font-weight: 800; line-height: 1.1;
   letter-spacing: -.04em; margin-bottom: 16px;
+  z-index: 3;
 }
-.hero h1 em { color: var(--blue-lt); font-style: normal; }
-.hero p { font-size: .98rem; color: var(--text2); max-width: 500px; margin: 0 auto 30px; }
-.heroBtns { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+.hero h1 em {
+  color: #00eaff;
+  font-style: normal;
+  text-shadow: 0 0 12px #00eaff99;
+}
+.cyanGlow {
+  color: #00eaff;
+  text-shadow: 0 0 18px #00eaffcc, 0 0 32px #00eaff44;
+}
+.neonBlue {
+  color: #1e90ff;
+  text-shadow: 0 0 18px #1e90ffcc, 0 0 32px #00eaff44;
+}
+.heroDesc {
+  font-size: 1.08rem;
+  color: #b6eaff;
+  max-width: 540px;
+  margin: 0 auto 30px;
+  text-shadow: 0 0 8px #00eaff33;
+  z-index: 3;
+}
+.heroBtns {
+  display: flex; justify-content: center; gap: 16px; flex-wrap: wrap;
+  z-index: 3;
+}
 
 /* STATS */
 .stats {
